@@ -64,6 +64,7 @@
     projects: [
       {
         title: "Laravel CRUD Application",
+        category: "web", 
         image: "assets/projects/laravel-crud.jpg",
         alt: "Laravel CRUD Application screenshot",
         description:
@@ -74,6 +75,7 @@
       },
       {
         title: "Travel Booking Website",
+        category: "web",
         image: "assets/projects/travel-website.jpg",
         alt: "Travel Booking Website screenshot",
         description:
@@ -84,6 +86,7 @@
       },
       {
         title: "Personal Blog Website",
+        category: "web",
         image: "assets/projects/blog-website.jpg",
         alt: "Personal Blog Website screenshot",
         description:
@@ -94,6 +97,7 @@
       },
       {
         title: "Admin Dashboard",
+        category: "web",
         image: "assets/projects/admin-dashboard.jpg",
         alt: "Admin Dashboard screenshot",
         description:
@@ -565,7 +569,7 @@ const mailtoLink = `mailto:${CONFIG.social.email}?subject=${encodeURIComponent(s
     initRevealAnimations();
     initCursor();
     initBackToTop();
-    initContactForm(fetch("[https://api.web3forms.com/submit](https://api.web3forms.com/submit)"));
+    initContactForm();
     initYear();
     initTypewriter();
   });
