@@ -170,10 +170,25 @@
       {
         name: "Getting Started with Artificial Intelligence",
         issuer: "IBM SkillsBuild",
+        date: "16 Jul 2025",‸‸
+        credentialId: "",‸
+        url: "https://drive.google.com/file/d/1UJn9oxWkAKDKNWsT_oT1T5OLoS7OBlWx/view?usp=drive_link"
+      },
+      {
+        name: "LAB: RAG with Langchain",
+        issuer: "IBM SkillsBuild",
         date: "16 Jul 2025",
         credentialId: "",
-        url: "https://drive.google.com/file/d/1UJn9oxWkAKDKNWsT_oT1T5OLoS7OBlWx/view?usp=drive_link"
+        url: "https://drive.google.com/file/d/1B3uHk0EKNOFaHfwM75sqUzk9a3sszGQ3/view?usp=drive_link"
+      },
+      {
+        name: "Journey to Cloud: Envisioning Your Solution",
+        issuer: "IBM SkillsBuild",
+        date: "17 Jul 2025",
+        credentialId: "",
+        url: "https://drive.google.com/file/d/1GdE6b4gUIe4e5MxMi8vyva4KM3CZ6qvR/view?usp=drive_link"
       }
+
     ]
   };
   
