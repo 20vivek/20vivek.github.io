@@ -170,8 +170,8 @@
       {
         name: "Getting Started with Artificial Intelligence",
         issuer: "IBM SkillsBuild",
-        date: "16 Jul 2025",‸‸
-        credentialId: "",‸
+        date: "16 Jul 2025",
+        credentialId: "",
         url: "https://drive.google.com/file/d/1UJn9oxWkAKDKNWsT_oT1T5OLoS7OBlWx/view?usp=drive_link"
       },
       {
