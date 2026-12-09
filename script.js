@@ -97,7 +97,7 @@
       },
       {
         title: "Admin Dashboard",
-        category: "web",
+        category: "dashboard",
         image: "assets/projects/admin-dashboard.jpg",
         alt: "Admin Dashboard screenshot",
         description:
