@@ -4,18 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vivek Sahu | Full Stack Developer Portfolio</title>
-  <meta name="description" content="Portfolio of Vivek Sahu — Full Stack Developer with PHP, Laravel, MySQL, and React experience" />
+  <meta name="description" content="Portfolio of Vivek Sahu — Full Stack Developer building web applications, real-time systems, and offline-first Android apps with PHP, Laravel, Node.js, React, MySQL, and Kotlin" />
   <!-- Fonts: Inter for UI, JetBrains Mono for code accents -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
+  <!-- Cinematic scroll progress beam -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient parallax glow backdrop -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1" data-parallax="0.06"></div>
+    <div class="ambient-orb orb-2" data-parallax="-0.05"></div>
+    <div class="ambient-orb orb-3" data-parallax="0.04"></div>
+  </div>
+
   <!-- Custom cursor (desktop only; disabled via JS on touch devices) -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
   <!-- Skip link for accessibility -->
   <a class="skip-link" href="#content">Skip to content</a>
@@ -26,7 +37,7 @@
       <a href="#" class="logo" aria-label="Home">VS<span>.</span></a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#hero" class="nav-link active">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
@@ -34,6 +45,7 @@
         <li><a href="#education" class="nav-link">Education</a></li>
         <li><a href="#certifications" class="nav-link">Certifications</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-indicator" id="navIndicator" aria-hidden="true"></li>
       </ul>
 
       <div class="nav-actions">
@@ -52,36 +64,36 @@
 
     <!-- Hero -->
     <section class="hero section" id="hero" aria-labelledby="hero-title">
-      <div class="hero-container">
-        <div class="hero-content">
-          <div class="hero-badges">
-            <span class="badge">Available for work</span>
+      <div class="container hero-container">
+        <div class="hero-content" id="heroContent">
+          <div class="hero-badges hero-anim" style="--delay: 0ms;">
+            <span class="badge badge-live"><span class="badge-dot" aria-hidden="true"></span>Available for work</span>
             <span class="badge">Open source contributor</span>
           </div>
 
-          <h1 class="hero-title" id="hero-title">
+          <h1 class="hero-title hero-anim" id="hero-title" style="--delay: 80ms;">
             Hi, I'm <span class="gradient-text">Vivek Sahu</span>
           </h1>
-          <p class="hero-subtitle" id="hero-subtitle">Full Stack Developer</p>
-          <p class="hero-description">
+          <p class="hero-subtitle hero-anim" id="hero-subtitle" style="--delay: 150ms;">Full Stack Developer</p>
+          <p class="hero-description hero-anim" style="--delay: 220ms;">
             Full Stack Developer with 1+ year of experience building web applications and RESTful APIs with PHP, Laravel and MySQL, and frontend interfaces with HTML, CSS, JavaScript and React. I've delivered loan modules, customer forms and authentication workflows for an NBFC platform.
           </p>
 
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-large btn-gradient">View Projects</a>
-            <a href="https://drive.google.com/file/d/1zhAkdfeWpKtxypFevfq8HbCO5Ojzdda_/view?usp=drive_link" class="btn btn-large btn-outline" target="_blank" rel="noopener">Download Resume</a>
+          <div class="hero-cta hero-anim" style="--delay: 290ms;">
+            <a href="#projects" class="btn btn-large btn-gradient magnetic">View Projects</a>
+            <a href="https://drive.google.com/file/d/1zhAkdfeWpKtxypFevfq8HbCO5Ojzdda_/view?usp=drive_link" class="btn btn-large btn-outline magnetic" target="_blank" rel="noopener">Download Resume</a>
           </div>
 
-          <div class="hero-social">
+          <div class="hero-social hero-anim" style="--delay: 360ms;">
             <a href="https://github.com/20vivek" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
             <a href="https://leetcode.com/u/vivek_k_sahu/" target="_blank" rel="noopener" aria-label="LeetCode">LeetCode</a>
             <a href="https://www.linkedin.com/in/vivek-k-sahu" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
           </div>
         </div>
 
-        <div class="hero-visual reveal">
+        <div class="hero-visual hero-anim" id="heroVisual" style="--delay: 180ms;">
           <!-- Developer-inspired decorative element: terminal-style code block -->
-          <div class="terminal-card">
+          <div class="terminal-card" id="terminalCard">
             <div class="terminal-header">
               <div class="dot red"></div>
               <div class="dot yellow"></div>
@@ -90,7 +102,7 @@
             </div>
             <div class="terminal-body">
               <div class="cmd-line"><span class="prompt">$</span> <span class="cmd">cat about_me.txt</span></div>
-              <div class="output">Full stack developer passionate about clean code.</div>
+              <div class="output">Full stack developer passionate about clean code, real-time systems, and offline-first apps.</div>
               <div class="cmd-line cursor-typing"><span class="prompt">$</span> <span class="cmd" id="typewriter"></span><span class="blink">_</span></div>
             </div>
           </div>
@@ -101,6 +113,11 @@
           <div class="glow glow-3"></div>
         </div>
       </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-label">Scroll</span>
+        <span class="scroll-cue-track"><span class="scroll-cue-thumb"></span></span>
+      </a>
     </section>
 
     <!-- About -->
@@ -166,10 +183,12 @@
           <p class="section-subtitle">Selected work with source code and live demos.</p>
         </div>
 
-        <div class="project-filters reveal" id="projectFilters">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="web">Web</button>
-          <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+        <div class="project-filters reveal" id="projectFilters" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button class="filter-btn" data-filter="realtime" role="tab" aria-selected="false">Real-Time &amp; AI</button>
+          <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
+          <button class="filter-btn" data-filter="dashboard" role="tab" aria-selected="false">Dashboard</button>
         </div>
 
         <div class="projects-grid" id="projectsGrid">
@@ -187,6 +206,7 @@
         </div>
 
         <div class="timeline" id="timeline">
+          <div class="timeline-progress" id="timelineProgress" aria-hidden="true"></div>
           <!-- Populated by script.js from CONFIG.experience -->
         </div>
 
