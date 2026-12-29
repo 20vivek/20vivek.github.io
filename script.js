@@ -21,7 +21,7 @@ const CONFIG = {
     intro:
       "Full Stack Developer with 1+ year of experience building web applications and RESTful APIs with PHP, Laravel and MySQL, and frontend interfaces with HTML, CSS, JavaScript and React. Delivered loan modules, customer forms and authentication workflows for an NBFC platform.",
     resumeUrl:
-      "https://drive.google.com/file/d/1zhAkdfeWpKtxypFevfq8HbCO5Ojzdda_/view?usp=drive_link"
+      "https://drive.google.com/file/d/1g9afGvFhgtytgMoKcVJMddZegcWO1R6g/view?usp=drive_link"
   },
 
   social: {
